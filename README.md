@@ -1,5 +1,9 @@
 # Granite & Ice — Curling
 
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/c/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/Song1981/granite-and-ice-curling/rank.svg)](https://make.fun/c/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/Song1981/granite-and-ice-curling/reward.svg)](https://make.fun/c/best-curling-game-20261228-2125)
+
 A complete four-end curling match against an AI rival skip, played offline in a
 desktop browser. Top-down sheet with the house, both teams' stones, sweeping with
 a brush trail, curling physics, takeouts, guards, hammer and end-by-end scoring.
