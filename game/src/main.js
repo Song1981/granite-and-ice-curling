@@ -1,4 +1,4 @@
-// Granite & Ice — a complete four-end curling match vs the rival skip.
+// Granite & Ice — a complete four-end curling match against the rival skip.
 import { HACK, HOUSE, HOG_X, launchVelocity, stepStone, collide, outOfPlay, speedOf, scoreEnd } from './physics.js';
 import { planAiShot, shotLabel } from './ai.js';
 import { render } from './render.js';
